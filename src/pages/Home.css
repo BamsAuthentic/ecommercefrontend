@@ -1,0 +1,54 @@
+.promo-banner {
+  padding-top: 0;
+}
+
+.promo-banner-inner {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-darker) 100%);
+  border-radius: var(--radius-lg);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 48px;
+  overflow: hidden;
+}
+
+.promo-banner-inner h2 {
+  color: var(--color-white);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  margin: 14px 0;
+  max-width: 420px;
+}
+
+.promo-banner-inner p {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 420px;
+  margin-bottom: 22px;
+}
+
+.promo-banner-inner img {
+  width: 320px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .promo-banner-inner {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 24px;
+  }
+
+  .promo-banner-inner h2,
+  .promo-banner-inner p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .promo-banner-inner img {
+    width: 100%;
+    max-width: 320px;
+  }
+}

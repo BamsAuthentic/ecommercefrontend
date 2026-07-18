@@ -1,0 +1,184 @@
+.admin-orders {
+  padding: 40px 0 80px;
+}
+
+.admin-orders h1 {
+  margin-bottom: 8px;
+}
+
+.admin-orders .subtitle {
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+}
+
+/* ── Table ─────────────────────────── */
+
+.admin-orders-table-wrapper {
+  overflow-x: auto;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.admin-orders-table thead {
+  background: var(--color-primary-lighter);
+}
+
+.admin-orders-table th {
+  padding: 14px 16px;
+  text-align: left;
+  color: var(--color-primary-darker);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.admin-orders-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.admin-orders-table tbody tr:hover {
+  background: #fafcff;
+}
+
+/* ── Items cell ────────────────────── */
+
+.order-items-cell {
+  max-width: 220px;
+}
+
+.order-items-cell ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.order-items-cell li {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+/* ── Status badge ──────────────────── */
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge--paiement_signale {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge--payee {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge--en_attente_paiement {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+/* ── Actions ───────────────────────── */
+
+.actions-cell {
+  min-width: 200px;
+}
+
+.actions-cell .btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-confirm {
+  background: var(--color-success);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.82rem;
+  transition: opacity var(--transition);
+}
+
+.btn-confirm:hover {
+  opacity: 0.9;
+}
+
+.btn-reject {
+  background: var(--color-danger);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.82rem;
+  transition: opacity var(--transition);
+}
+
+.btn-reject:hover {
+  opacity: 0.9;
+}
+
+.reject-form {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reject-form textarea {
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  resize: vertical;
+  font-size: 0.82rem;
+}
+
+.reject-form .btn-group-inline {
+  display: flex;
+  gap: 6px;
+}
+
+.reject-form .btn-group-inline button {
+  flex: 1;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+
+/* ── Empty state ───────────────────── */
+
+.admin-empty {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--color-text-muted);
+}
+
+.admin-empty p {
+  font-size: 1.1rem;
+}
+
+/* ── Loading ───────────────────────── */
+
+.admin-loading {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--color-text-muted);
+}

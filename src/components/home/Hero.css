@@ -1,0 +1,140 @@
+.hero {
+  background: linear-gradient(160deg, var(--color-primary-lighter) 0%, #ffffff 60%);
+  overflow: hidden;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  top: -220px;
+  right: -160px;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 48px;
+  padding: 64px 24px 40px;
+}
+
+.hero-text h1 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: var(--color-primary);
+}
+
+.hero-text > p {
+  color: var(--color-text-muted);
+  max-width: 520px;
+  margin-bottom: 30px;
+  font-size: 1.02rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.hero-trust {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-primary-darker);
+}
+
+.hero-trust li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-trust svg {
+  color: var(--color-primary);
+}
+
+.hero-media {
+  position: relative;
+  justify-self: center;
+}
+
+.hero-media img {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 8px solid var(--color-white);
+}
+
+.hero-media-badge {
+  position: absolute;
+  bottom: -12px;
+  left: -20px;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.hero-media-badge strong {
+  color: var(--color-primary);
+  font-size: 1.2rem;
+}
+
+.hero-media-badge span {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 900px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  .hero-text > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions,
+  .hero-trust {
+    justify-content: center;
+  }
+
+  .hero-media {
+    order: -1;
+  }
+
+  .hero-media img {
+    max-width: 300px;
+  }
+
+  .hero-media-badge {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -16px;
+  }
+}
